@@ -1,0 +1,186 @@
+/* ===== Global Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #0d0d0d;
+  color: #eee;
+  line-height: 1.5;
+}
+
+/* ===== Main Container ===== */
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 25px 30px;
+  background: #1a1a1a;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(255, 193, 7, 0.1);
+}
+
+/* ===== Header ===== */
+header {
+  margin-bottom: 25px;
+}
+
+header a {
+  color: #ffc107;
+  text-decoration: none;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+header a:hover {
+  text-decoration: underline;
+}
+
+header button {
+  background: #ffc107;
+  border: none;
+  padding: 7px 12px;
+  border-radius: 6px;
+  color: #000;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+header button:hover {
+  background: #ffdb4d;
+}
+
+/* ===== Headings ===== */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 32px;
+  letter-spacing: 1px;
+  color: #ffcc33;
+  text-shadow: 0 0 8px rgba(255, 200, 0, 0.4);
+}
+
+/* ===== Forms ===== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+label {
+  color: #ffcc33;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  background: #333;
+  border: 1px solid #555;
+  color: #eee;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+textarea {
+  min-height: 120px;
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+/* Main action buttons (gold) */
+button[type="submit"] {
+  background: #ffc107;
+  color: #000;
+}
+
+button[type="submit"]:hover {
+  background: #ffdb4d;
+}
+
+/* Edit Button Styling */
+.button.edit {
+    background-color: #3b82f6; /* Blue for edit */
+    color: white;
+}
+
+.button.edit:hover {
+    background-color: #2563eb;
+}
+
+/* Delete Button Styling */
+.delete-button {
+    background-color: #ef4444; /* Red for delete */
+    color: white;
+}
+/* Delete button */
+button.delete,
+button[type='button'] {
+  background: #d9534f;
+  color: white;
+}
+
+button.delete:hover,
+button[type='button']:hover {
+  background: #b52b27;
+}
+
+/* ===== Error Messages ===== */
+ul {
+  padding-left: 18px;
+  color: #ff4e4e;
+  margin-bottom: 15px;
+}
+
+li {
+  margin-bottom: 5px;
+}
+
+/* ===== Movie List ===== */
+ul.movie-list {
+  list-style: none;
+}
+
+ul.movie-list li {
+  background: #262626;
+  padding: 15px 18px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border-left: 4px solid #ffc107;
+  transition: transform 0.15s;
+}
+
+ul.movie-list li:hover {
+  transform: translateX(5px);
+}
+
+ul.movie-list li a {
+  color: #ffd54a;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+ul.movie-list li a:hover {
+  color: white;
+}
+
+/* ===== Movie Details Page ===== */
+p {
+  margin-bottom: 10px;
+}
+
+p span.label {
+  color: #ffc107;
+  font-weight: bold;
+}

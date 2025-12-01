@@ -1,0 +1,10 @@
+extends ../layout
+
+block content
+  h1 Movies
+  if currentUser
+    a(href='/movies/add') Add a movie
+  ul.movie-list
+    each m in movies
+      li
+        a(href=`/movies/${m._id}`) #{m.name} (#{m.year || 'n/a'})

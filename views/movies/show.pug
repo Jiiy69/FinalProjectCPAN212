@@ -1,0 +1,13 @@
+extends ../layout
+
+block content
+    h1 #{movie.name}
+    p #{movie.description}
+    p Year: #{movie.year || 'n/a'}
+    p Genres: #{movie.genres && movie.genres.length ? movie.genres.join(', ') : 'n/a'}
+    p Rating: #{movie.rating || 'n/a'}
+    
+    if currentUser && movie.userId && currentUser.id == movie.userId._id.toString()
+        a(href=`/movies/${movie._id}/edit`) Edit 
+        button(type='button' onclick=`deleteMovie('${movie._id}')`) Delete
+    script(src='/js/main.js')

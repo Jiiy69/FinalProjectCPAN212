@@ -1,0 +1,16 @@
+extends ../layout
+
+block content
+  h1 Login
+  if errors
+    ul
+      each e in errors
+        li #{e.msg}
+  form(action='/login' method='post')
+    label(for='email') Email
+    input(type='email' name='email' value=(data.email || ''))
+    br
+    label(for='password') Password
+    input(type='password' name='password')
+    br
+    button(type='submit') Login
